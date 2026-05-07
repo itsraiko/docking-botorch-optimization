@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+deneme1/
+deneme2 */
+deneme3/
+deneme4 (workstation)/
+deneme5/
+deneme6(udp)/
+Vina-GPU-2.1/
+actives_pdbqt/
+inactives_pdbqt/
+qvinaout/
+vinacudaout/
+udpout/
+drive-download-*.zip

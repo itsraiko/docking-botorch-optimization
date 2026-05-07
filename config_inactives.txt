@@ -1,0 +1,9 @@
+receptor = /home/ege/alicanvina/receptor.pdbqt
+ligand_directory = /home/ege/alicanvina/inactives_pdbqt
+center_x = 125.07
+center_y = 103.21
+center_z = -42.65
+size_x = 20
+size_y = 20
+size_z = 20
+thread = 8192

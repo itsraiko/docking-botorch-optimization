@@ -1,0 +1,16 @@
+[
+  {
+    "iteration": 1,
+    "phase": "init",
+    "params": {
+      "weight_gauss1": -0.035579,
+      "weight_gauss2": -0.005156,
+      "weight_repulsion": 0.8402450000000001,
+      "weight_hydrophobic": -0.035069,
+      "weight_hydrogen": -0.587439,
+      "weight_rot": 0.05845999999999999
+    },
+    "auc": 0.5,
+    "elapsed_s": 46
+  }
+]
